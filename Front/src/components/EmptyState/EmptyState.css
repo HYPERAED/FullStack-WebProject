@@ -1,0 +1,53 @@
+.no-user-container {
+  text-align: center;
+  margin-top: 3rem; /* space from top */
+  padding: 0px 20px 50px;
+}
+
+.no-user-icon {
+  margin: 0 auto;
+}
+
+.no-user-title {
+  margin-top: 0.5rem;
+  font-size: 1.225rem; /* text-lg */
+  font-weight: 600;
+  color: #111827; /* gray-900 */
+}
+
+.no-user-text {
+  margin-top: 0; 
+  font-size: 0.920rem;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.no-user-button-wrapper {
+  margin-top: 1.5rem;
+}
+
+.no-user-button {
+  display: inline-flex;
+  font-weight: 700;  
+  align-items: center;
+  padding: 0.65rem 2rem;
+  background: #2563eb;
+  color: white;
+  border-radius: 0.375rem;
+  font-size: 1.125rem;
+  border: none;
+  cursor: pointer;
+  gap: 0.25rem;
+  transition: 0.2s ease-in-out;
+}
+
+.no-user-button:hover {
+  background: white;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+}
+
+.no-user-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #3b82f6, 0 0 0 4px rgba(59, 130, 246, 0.2);
+}

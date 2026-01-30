@@ -1,0 +1,81 @@
+.profile-container {
+  display: flex;
+  width: 80%;
+  max-width: 800px;
+  margin: 50px auto;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.profile-left {
+  flex: 1;
+  background-color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-icon {
+  color: #555;
+}
+
+.profile-right {
+  flex: 2;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.profile-right h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.profile-right p {
+  margin: 10px 0 30px;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.profile-stats {
+  color: #444;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.profile-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.logout-btn,
+.delete-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logout-btn {
+  background-color: #3498db;
+  color: white;
+}
+
+.logout-btn:hover {
+  background-color: #2980b9;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}

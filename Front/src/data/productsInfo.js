@@ -1,0 +1,112 @@
+
+const initialProducts = [
+  {
+    id: 1,
+    name: "Modern Laptop",
+    description: "High-performance laptop for professionals",
+    price: 900.99,
+    category: "Electronics",
+    image_url: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+  },
+  {
+    id: 2,
+    name: "Wireless Headphones",
+    description: "Premium noise-canceling headphones",
+    price: 10.99,
+    category: "Electronics",
+    image_url: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+  },
+  {
+    id: 3,
+    name: "Running Shoes",
+    description: "Comfortable athletic shoes for runners",
+    price: 9.99,
+    category: "Fashion",
+    image_url: "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+  },
+  {
+    id: 4,
+    name: "Coffee Maker",
+    description: "Automatic drip coffee maker",
+    price: 29.99,
+    category: "Home",
+    image_url: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085",
+  },
+  {
+    id: 5,
+    name: "Backpack",
+    description: "Durable everyday backpack",
+    price: 10.99,
+    category: "Accessories",
+    image_url: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62",
+  },
+  {
+    id: 6,
+    name: "iPhone 11 - 64GB",
+    description: "Sleek Apple smartphone with 64GB storage",
+    price: 269.99,
+    category: "Electronics",
+    image_url: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+  },
+  {
+    id: 7,
+    name: "White T-Shirt Classic",
+    description: "100% cotton plain white t-shirt",
+    price: 7.99,
+    category: "Fashion",
+    image_url: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
+  },
+  {
+    id: 8,
+    name: "Round chair",
+    description: "Comfortable round chair",
+    price: 2.99,
+    category: "Home",
+    image_url: "https://images.unsplash.com/photo-1503602642458-232111445657",
+  },
+  {
+    id: 9,
+    name: "Skeleton Shirt Graphic",
+    description: "Black skeleton print t-shirt",
+    price: 4.99,
+    category: "Fashion",
+    image_url: "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb",
+  },
+  {
+    id: 10,
+    name: "AirPods 2nd Gen",
+    description: "Wireless earbuds with long battery life",
+    price: 19.99,
+    category: "Electronics",
+    image_url: "https://images.unsplash.com/photo-1590658268037-6bf12165a8df",
+  },
+  {
+    id: 11,
+    name: "Luxury Couch",
+    description: "Stylish couch with plush cushions",
+    price: 399.99,
+    category: "Home",
+    image_url: "https://images.unsplash.com/photo-1505691938895-1758d7feb511",
+  },
+  {
+    id: 12,
+    name: "Digital Camera",
+    description: "High-resolution digital camera for photography enthusiasts",
+    price: 199.99,
+    category: "Electronics",
+    image_url: "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f",
+  },
+  {
+    id: 13,
+    name: "Smart Watch",
+    description: "Stylish smartwatch with fitness tracking and notifications",
+    price: 19.99,
+    category: "Fashion",
+    image_url: "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+  },
+
+];
+
+const categories = ["Electronics", "Fashion", "Home", "Accessories"];
+
+export { initialProducts, categories };
